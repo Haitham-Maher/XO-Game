@@ -1,0 +1,44 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.game {
+    width: 255px;
+    text-align: center;
+    font-family: system-ui;
+    color: white;
+    margin: auto;
+    font-weight: 500;
+}
+
+.title {
+    background: #f25;
+    margin: 20px 0;
+    padding: 10px;
+    /* width: 53.5%; */
+}
+
+span {
+    color: yellow;
+}
+
+.container {
+    margin-top: -18px;
+    /* margin: 0 20%; */
+}
+
+.square {
+    width: 80px;
+    height: 80px;
+    background: #f25;
+    float: left;
+    margin: 2px;
+    font-size: 50px;
+    line-height: 70px;
+}
+
+.square:hover {
+    background: #111;
+    cursor: pointer;
+}
